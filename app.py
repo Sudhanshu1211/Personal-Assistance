@@ -42,7 +42,7 @@ if user_message:
     
     # send the user message to the n8n webhook
     response = requests.post(
-        "http://localhost:5678/webhook/6be4ae4d-ead7-4cb8-85fe-c2bb3bec1e91",  # replace with your n8n webhook URL
+        "https://sudhanshushukla.app.n8n.cloud/webhook/8b612604-b15c-4fd8-b5af-a7caf0f99545",  # replace with your n8n webhook URL
         json={"message": user_message}
     )
     
